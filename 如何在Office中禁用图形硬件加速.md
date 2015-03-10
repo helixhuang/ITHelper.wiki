@@ -1,0 +1,1 @@
+http://www.thewindowsclub.com/turn-off-hardware-graphics-acceleration-office-2013
