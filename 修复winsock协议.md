@@ -1,0 +1,1 @@
+自动在命令提示符内执行netsh winsock reset，然后重启计算机 
